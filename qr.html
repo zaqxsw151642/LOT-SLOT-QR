@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QR PromptPay สวยๆ</title>
+  <link rel="stylesheet" href="qr.css">
+  <nav>
+  <ul>
+    <li><a href="index.html">armlnwza</a></li>
+    <li><a href ="slot.html">Slot</a></li>
+  </ul>
+</nav>
+</head>
+<body>
+  <div class="container">
+    <h1>สร้าง QR PromptPay</h1>
+    <form id="promptpay-form">
+      <label for="id">เลขพร้อมเพย์ (เบอร์/บัตร ปชช.):</label>
+      <input type="text" id="id" required placeholder="เช่น 0812345678">
+      <label for="amount">จำนวนเงิน (บาท):</label>
+      <input type="number" id="amount" step="0.01" placeholder="เว้นว่างหากไม่ระบุ">
+      <button type="submit">สร้าง QR</button>
+      <div id="error"></div>
+    </form>
+    <div id="qrcode"></div>
+  </div>
+  <script src="qr.js"></script>
+</body>
+</html>
